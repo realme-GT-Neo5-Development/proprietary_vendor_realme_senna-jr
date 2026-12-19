@@ -1,0 +1,51 @@
+{
+  "config": {
+    "hw_platform": ["MTP", "QRD"],
+    "soc_id": ["415","439", "457", "591"]
+  },
+  "palm":{
+    "owner": "sns_palm",
+    ".config":{
+      "owner": "sns_palm",
+      "is_available":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "fold_type":{ "type": "int", "ver": "0",
+        "data": "2"
+      },
+      "prox_type":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "x_limit":{ "type": "int", "ver": "0",
+        "data": "1"
+      },
+      "y_limit":{ "type": "int", "ver": "0",
+        "data": "6"
+      },
+      "z_limit":{ "type": "int", "ver": "0",
+        "data": "0"
+      },
+      "delta_ms_limit":{ "type": "int", "ver": "0",
+        "data": "5000"
+      },
+      "delta_ms_low":{ "type": "int", "ver": "0",
+        "data": "200"
+      },
+      "x_gyro_limit":{ "type": "int", "ver": "0",
+        "data": "300000"
+      },
+      "y_gyro_limit":{ "type": "int", "ver": "0",
+        "data": "300000"
+      },
+      "z_gyro_limit":{ "type": "int", "ver": "0",
+        "data": "300000"
+      },
+      "move_limit":{ "type": "int", "ver": "0",
+        "data": "8"
+      },
+      "als_limit":{ "type": "int", "ver": "0",
+        "data": "3"
+      }
+    }
+  }
+}
